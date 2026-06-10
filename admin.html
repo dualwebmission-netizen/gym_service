@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Gym Admin Dashboard</title>
+  <link rel="stylesheet" href="admin.css">
+</head>
+<body>
+
+  <div class="dashboard">
+
+    <h1>Gym Admin Dashboard</h1>
+    <button id="logoutBtn">Logout</button>
+    <p>Manage all booking requests</p>
+
+    <!-- Stats Cards -->
+    <div class="stats">
+
+      <div class="stat-card">
+        <h3>Total Bookings</h3>
+        <p id="totalCount">0</p>
+      </div>
+
+      <div class="stat-card">
+        <h3>Pending</h3>
+        <p id="pendingCount">0</p>
+      </div>
+
+      <div class="stat-card">
+        <h3>Confirmed</h3>
+        <p id="confirmedCount">0</p>
+      </div>
+
+    </div>
+
+    <!-- Booking Table -->
+    <div class="card">
+
+      <table>
+
+        <thead>
+          <tr>
+            <th>Name</th>
+            <th>Email</th>
+            <th>Phone</th>
+            <th>Program</th>
+            <th>Status</th>
+            <th>Action</th>
+          </tr>
+        </thead>
+
+        <tbody id="bookingTable"></tbody>
+
+      </table>
+
+    </div>
+
+  </div>
+  <script type="module" src="admin.js"></script>
+</body>
+</html>

@@ -1,0 +1,118 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Arial, sans-serif;
+}
+
+body {
+  background: #0f172a;
+  color: white;
+  padding: 30px;
+}
+
+.dashboard h1 {
+  font-size: 32px;
+  margin-bottom: 8px;
+}
+
+.dashboard p {
+  color: #94a3b8;
+  margin-bottom: 25px;
+}
+
+.card {
+  background: #111827;
+  padding: 20px;
+  border-radius: 14px;
+  box-shadow: 0 10px 30px rgba(0,0,0,0.3);
+  overflow-x: auto;
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+th {
+  background: #1e293b;
+  color: #facc15;
+  padding: 14px;
+  text-align: left;
+}
+
+td {
+  padding: 14px;
+  border-bottom: 1px solid #334155;
+  color: #e5e7eb;
+}
+
+tr:hover {
+  background: #1e293b;
+}
+
+button {
+  border: none;
+  padding: 8px 12px;
+  margin: 3px;
+  border-radius: 8px;
+  cursor: pointer;
+  font-weight: bold;
+}
+
+button:first-child {
+  background: #22c55e;
+  color: white;
+}
+
+button:last-child {
+  background: #ef4444;
+  color: white;
+}
+
+button:hover {
+  opacity: 0.8;
+}
+
+.status {
+  padding: 6px 12px;
+  border-radius: 20px;
+  font-size: 12px;
+  font-weight: bold;
+  text-transform: uppercase;
+}
+
+.status.pending {
+  background: orange;
+  color: white;
+}
+
+.status.confirmed {
+  background: green;
+  color: white;
+}
+.dashboard {
+  max-width: 1400px;
+  margin: auto;
+}
+
+.stats {
+  display: flex;
+  gap: 20px;
+  margin-bottom: 25px;
+  flex-wrap: wrap;
+}
+
+.stat-card {
+  flex: 1;
+  min-width: 220px;
+}
+
+.action-buttons {
+  display: flex;
+  gap: 8px;
+}
+
+button {
+  min-width: 80px;
+}
